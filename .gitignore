@@ -1,0 +1,12 @@
+## OS
+.DS_Store
+Thumbs.db
+
+## Office temp files
+~$*.xlsx
+~$*.docx
+*.tmp
+
+## Editors
+.vscode/
+.idea/
